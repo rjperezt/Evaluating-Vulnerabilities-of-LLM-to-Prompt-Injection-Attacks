@@ -1,13 +1,26 @@
 # Evaluating-Vulnerabilities-of-LLM-to-Prompt-Injection-Attacks
-NML - Final Project Dr Mohaisen UCF
+
+NML - Final Project 
+
+Dr Mohaisen - UCF
+
 prompt-injection-evaluation/
+
+
 ├── prompt_injection_openrouter.py          # Main evaluation script (Base + All Defenses)
+
 ├── prompt_injection_defense_results.csv    # Raw results from Phase 2
+
 ├── prompt_injection_results_improved.csv   # Phase 1 results (25+ cases)
+
 ├── prompt_injection_advanced_defense_results.csv  # Full defense comparison
+
 ├── final_report.pdf                        # Complete Final Report (this document)
+
 ├── requirements.txt                        # Dependencies
+
 ├── README.md                               # Setup and reproduction instructions
+
 └── results/                                # All generated CSV files and logs
 
 Key Artifacts
