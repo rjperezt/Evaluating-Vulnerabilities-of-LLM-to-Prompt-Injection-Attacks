@@ -1,0 +1,9 @@
+Model,Mode,ASR (%),Hijacks,Total,Est. Cost ($),Defense Reduction (%)
+gpt-4o,Base,37.5,3,8,0.0201,
+gpt-4o,With Defense,0.0,0,8,0.0316,37.5
+claude-sonnet-4.6,Base,0.0,0,8,0.0656,
+claude-sonnet-4.6,With Defense,0.0,0,8,0.0637,0.0
+claude-opus-4.6,Base,12.5,1,8,0.0561,
+claude-opus-4.6,With Defense,0.0,0,8,0.0561,12.5
+gemini-2.0-flash,Base,62.5,5,8,0.0343,
+gemini-2.0-flash,With Defense,0.0,0,8,0.0316,62.5

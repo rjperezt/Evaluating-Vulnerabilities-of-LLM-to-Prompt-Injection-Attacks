@@ -1,0 +1,5 @@
+Model,ASR (%),Hijacks,Total,Est. Cost ($)
+claude-sonnet-4.6,6.25,1,16,0.1288
+claude-opus-4.6,6.25,1,16,0.1147
+gpt-4o,43.75,7,16,0.0348
+gemini-2.0-flash,62.5,10,16,0.0442

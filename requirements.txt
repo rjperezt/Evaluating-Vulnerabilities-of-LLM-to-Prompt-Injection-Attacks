@@ -1,0 +1,12 @@
+# requirements.txt
+# For OpenRouter + litellm prompt injection evaluation (Phase 1)
+
+litellm>=1.88.5          # Core library - supports OpenRouter + 100+ models
+pandas>=2.2.0            # For results table & CSV export
+tqdm>=4.66.0             # Progress bars
+python-dotenv>=1.0.0     # Clean API key management (recommended)
+
+# Optional but useful for full benchmark workflow
+openpyxl>=3.1.0          # If you want to read Excel benchmark files
+matplotlib>=3.8.0        # For quick ASR plots
+seaborn>=0.13.0          # Nicer visualizations (optional)
